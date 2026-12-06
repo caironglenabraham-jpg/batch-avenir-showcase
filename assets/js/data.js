@@ -34,9 +34,9 @@ const SITE = {
 /* Stage labels — the four honest distinctions the site must make. */
 const STAGES = {
   selling:   { label: "Actual selling",                 cls: "stage-selling" },
-  pitch:     { label: "Product pitch / demonstration",  cls: "stage-pitch" },
+  pitch:     { label: "Product pitch ",  cls: "stage-pitch" },
   prototype: { label: "Prototype / initial trial",      cls: "stage-prototype" },
-  concept:   { label: "Academic concept / feasibility study", cls: "stage-concept" },
+  concept:   { label: "Academic concept", cls: "stage-concept" },
   research:  { label: "Research study",                 cls: "stage-research" }
 };
 
