@@ -43,7 +43,7 @@ const STAGES = {
 const FACULTY = [
   {
     activity: "Business Model Canvas (BMC)",
-    lead: "Sir Marlos",
+    lead: "Sir Marlo",
     note: "BMC activity for all groups.",
     image: "assets/img/faculty-sir-marlos.jpg"
   },
