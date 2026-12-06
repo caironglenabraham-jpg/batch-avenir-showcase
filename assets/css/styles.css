@@ -584,3 +584,14 @@ p { margin: 0 0 1em; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+/* Fix overlapping stage badges on About page */
+.stage-selling,
+.stage-pitch,
+.stage-prototype,
+.stage-concept,
+.stage-research {
+  white-space: normal !important;
+  line-height: 1.35 !important;
+  max-width: 100% !important;
+  display: inline-block !important;
+}
