@@ -208,7 +208,7 @@ const GROUPS = [
     ]
   },
 
-  /* ------------------------------------------------------------------ 5 */
+ /* ------------------------------------------------------------------ 5 */
   {
     slug: "favrique",
     name: "Favrique",
@@ -221,7 +221,7 @@ const GROUPS = [
       "Pauline Mascardo",
       "Nova Sofia Tompong"
     ],
-    product: "Not provided in the submitted information.",
+    product: "Upcycled Denim & Leather Utility Bag (Product Sample)",
     stage: "concept",
     statusNote:
       "The research explores alternative nut butters, including mango kernel, avocado, jackfruit, durian, rambutan, and mangosteen. The source does not provide a finalized product field or evidence of actual selling. These are presented as researched product concepts / academic proposals only, not products already sold. No finalized recipe, prototype, product packaging, price, or commercial launch is stated.",
@@ -235,13 +235,14 @@ const GROUPS = [
       abstract:
         "This study aimed to determine awareness, attitude, and willingness to purchase a variety of alternative nut butters among the consumers. Additionally, the research aims to gather data from the residents of Iligan City. Specifically, it seeks to evaluate the feasibility and market potential of alternative nut butters in terms of consumer awareness, consumers perception, product image, pricing, and willingness to buy. The quantitative research focused on alternative nut butter through a survey that suggests possible alternative nut butters from mango kernel, avocado, jackfruit, durian, rambutan, and mangosteen. The researchers utilized descriptive (frequency, percentage, mean, standard deviation) and inferential (ANOVA, correlation) statistical tools to analyze the data gathered from the survey. Based on the data gathered, avocado ranked 1st as the most preferred alternative nut butter with a percentage of 65.5%, the second most preferred nut butter alternative is the mango kernels butter 63%, and durian as the least preferred alternative nut butter among the six alternative nut butter with a percentage of 15.5%. Furthermore, looking for alternatives for nut butter helps reduce the fruit kernel waste while also providing options for those individuals who have peanut allergies, looking for innovative, organic and healthy nut butter alternatives. The research also suggests that these nut butter alternatives may not only help the environment but can also contribute to the development of healthier food choices and create new opportunities for local food businesses and entrepreneurs in Iligan City."
     },
-    images: [],
+    images: [
+      { file: "favrique-bag-product-sample.jpg", alt: "Favrique upcycled denim and leather utility bag sample", caption: "Product sample" }
+    ],
     docs: [
       { label: "Business Model Canvas (BMC)", url: "https://drive.google.com/file/d/1BggdzDU3QDGGDjMRzPMsfz98lZhYboRq/view?usp=drive_link" },
       { label: "Value Proposition Canvas (VPC)", url: "https://drive.google.com/file/d/13xS0xrikoYuIo_3XuGcbdovtGa5rkigL/view?usp=drive_link" }
     ]
   },
-
   /* ------------------------------------------------------------------ 6 */
   {
     slug: "corp-xyz",
