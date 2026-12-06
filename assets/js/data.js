@@ -27,7 +27,7 @@ const SITE = {
     "A showcase of the research, product concepts, prototypes, and entrepreneurial work developed by the BS Entrepreneurship Class of 2025–2029 at Mindanao State University–Iligan Institute of Technology.",
   advisor: "Professor Jupert Jasser Abellana",
   classFolder:
-    "https://drive.google.com/drive/folders/1oZXTSE5zwfxcm2msw36c1SaKzXHNRnGn?usp=sharing",
+    "https://drive.google.com/drive/folders/1S7OJ2-OpJsDcl_b7dVpRbHwdluvoZnXu?usp=sharing",
   heroImage: "assets/img/batch-avenir-class-photo.jpg"
 };
 
