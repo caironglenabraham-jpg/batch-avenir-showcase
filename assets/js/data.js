@@ -26,7 +26,7 @@ const SITE = {
   intro:
     "A showcase of the research, product concepts, prototypes, and entrepreneurial work developed by the BS Entrepreneurship Class of 2025–2029 at Mindanao State University–Iligan Institute of Technology.",
   advisor: "Professor Jupert Jasser Abellana",
- classFolder:
+  classFolder:
     "https://drive.google.com/drive/folders/1S7OJ2-OpJsDcl_b7dVpRbHwdluvoZnXu?usp=drive_link",
   heroImage: "assets/img/batch-avenir-class-photo.jpg"
 };
@@ -34,9 +34,9 @@ const SITE = {
 /* Stage labels — the four honest distinctions the site must make. */
 const STAGES = {
   selling:   { label: "Actual selling",                 cls: "stage-selling" },
-  pitch:     { label: "Product pitch ",  cls: "stage-pitch" },
+  pitch:     { label: "Product pitch ",                 cls: "stage-pitch" },
   prototype: { label: "Prototype / initial trial",      cls: "stage-prototype" },
-  concept:   { label: "Academic concept", cls: "stage-concept" },
+  concept:   { label: "Academic concept",               cls: "stage-concept" },
   research:  { label: "Research study",                 cls: "stage-research" }
 };
 
@@ -160,7 +160,7 @@ const GROUPS = [
       abstract:
         "Backgrounds: Modernized sweet potato snacks can broaden local food-product offerings, yet their market potential depends on more than novelty or favorable attribute ratings.\n\nObjectives: This study examined recognition, utilization, and perceived value-added attributes of Sweet Potato Pillows, Sweet Potato Mochi, and Sweet Potato Buchi among young consumers in Iligan City, Philippines.\n\nMethodology: A quantitative descriptive-correlational survey of 300 purposively recruited adults examined product recognition, general sweet potato consumption, stated purchase reasons, and four-point importance ratings. Descriptive statistics, exploratory group comparisons, and reported Pearson tests were used.\n\nFindings: Buchi was the most recognized concept (45.33%), followed by Pillows (11.67%) and Mochi (5.33%). Sweet potato-product consumption was generally occasional, and taste was the leading stated buying reason (89.67%). All four value-added attributes were rated extremely important across concepts (M = 3.48-3.72), with health/nutritional value and economic value consistently leading. Feature-importance ratings differed by sex and occupation, while awareness and usage did not show significant demographic differences; reported variant-feature associations were statistically significant.\n\nConclusions: The results identify distinct early market tasks: introducing less familiar product formats while developing compelling sensory, nutritional, visual, and price propositions. The study supplies a youth-market diagnostic for food MSMEs and priorities for subsequent prototype and purchase testing."
     },
-   images: [
+    images: [
       { file: "kamotasty-logo.jpg", alt: "KamoTasty business logo", caption: "KamoTasty Logo" },
       { file: "kamotasty-sweet-potato-buchi.jpg", alt: "KamoTasty Sweet Potato Buchi, sesame-coated and broken open to show the orange sweet potato and cheese centre", caption: "Sweet Potato Buchi" },
       { file: "kamotasty-sweet-potato-pillows.jpg", alt: "KamoTasty Sweet Potato Pillows, chili-seasoned, served in a paper basket", caption: "Sweet Potato Pillows" },
@@ -210,7 +210,7 @@ const GROUPS = [
     ]
   },
 
- /* ------------------------------------------------------------------ 5 */
+  /* ------------------------------------------------------------------ 5 */
   {
     slug: "favrique",
     name: "Favrique",
@@ -245,6 +245,7 @@ const GROUPS = [
       { label: "Value Proposition Canvas (VPC)", url: "https://drive.google.com/file/d/13xS0xrikoYuIo_3XuGcbdovtGa5rkigL/view?usp=drive_link" }
     ]
   },
+
   /* ------------------------------------------------------------------ 6 */
   {
     slug: "corp-xyz",
@@ -270,7 +271,8 @@ const GROUPS = [
         "Consumer Preferences, Frozen Snacks, Product Innovation, Usage–Attitude–Image, Willingness to Pay",
       abstract:
         "Backgrounds: A familiar frozen snack can be made more distinctive through coating, texture, and presentation, but its value also depends on affordability and convenient access.\n\nObjectives: This study applied Usage–Attitude–Image (UAI) to identify product preferences, consumption settings, desired image, and price–value expectations for an Ice Cream Candy concept among consumers in Iligan City.\n\nMethodology: A descriptive consumer survey gathered 300 usable responses, including a separate three-layer choice module reported for 281 respondents. Frequencies, percentages, item means, and descriptive content categories informed an integrated market profile.\n\nFindings: The sample was 90.00% students, and 74.33% reported monthly allowance/income below ₱5,000. Afternoon consumption (60.00%) and fixed-booth preference (76.67%) were prominent; lack of availability was the leading barrier (49.67%). Chocolate base flavor (70.33%), dark-chocolate coating (55.33%), crunchy texture (58.00%), and popsicle format (48.67%) led key selections. Clean, mess-free eating had the highest image-item mean (M=4.21). The largest willingness-to-pay group selected ₱20–₱30 (39.67%).\n\nConclusions: A viable Ice Cream Candy proposition combines recognizable flavors with perceptible sensory upgrades, convenient handling, visible value, and reliable access; higher-price variants require direct market testing rather than premium branding alone."
-   images: [
+    },
+    images: [
       { file: "corp-xyz-geladinho.jpg", alt: "4 Ways to Enjoy Geladinho premium ice cream candy infographic", caption: "4 Ways to Enjoy Geladinho" },
       { file: "corp-xyz-gelandinho-prototype.jpg", alt: "CORP XYZ Gelandinho inedible prototype", caption: "Gelandinho prototype — inedible, not a finished edible product" }
     ],
