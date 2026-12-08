@@ -130,4 +130,4 @@ Change those three and the whole site re-themes.
 
 ## Content provenance
 
-Every research title, keyword, member name, and abstract is reproduced verbatim from the class source material. Status labels and status paragraphs are drawn from the supplied group status notes. No price, date, sales figure, award, or publication detail has been invented. Where the source is silent, the site says so.
+Every research title, keyword, member name, and abstract is reproduced verbatim from the class source material. Status labels and status paragraphs are drawn from the supplied group status notes. No price, date, sales figure, award, or publication detail has been invented. Where the source is silent, the site says so.   .
