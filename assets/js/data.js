@@ -270,9 +270,8 @@ const GROUPS = [
         "Consumer Preferences, Frozen Snacks, Product Innovation, Usage–Attitude–Image, Willingness to Pay",
       abstract:
         "Backgrounds: A familiar frozen snack can be made more distinctive through coating, texture, and presentation, but its value also depends on affordability and convenient access.\n\nObjectives: This study applied Usage–Attitude–Image (UAI) to identify product preferences, consumption settings, desired image, and price–value expectations for an Ice Cream Candy concept among consumers in Iligan City.\n\nMethodology: A descriptive consumer survey gathered 300 usable responses, including a separate three-layer choice module reported for 281 respondents. Frequencies, percentages, item means, and descriptive content categories informed an integrated market profile.\n\nFindings: The sample was 90.00% students, and 74.33% reported monthly allowance/income below ₱5,000. Afternoon consumption (60.00%) and fixed-booth preference (76.67%) were prominent; lack of availability was the leading barrier (49.67%). Chocolate base flavor (70.33%), dark-chocolate coating (55.33%), crunchy texture (58.00%), and popsicle format (48.67%) led key selections. Clean, mess-free eating had the highest image-item mean (M=4.21). The largest willingness-to-pay group selected ₱20–₱30 (39.67%).\n\nConclusions: A viable Ice Cream Candy proposition combines recognizable flavors with perceptible sensory upgrades, convenient handling, visible value, and reliable access; higher-price variants require direct market testing rather than premium branding alone."
-    },
-    images: [
-      { file: "corp-xyz-geladinho.jpg", alt: "4 Ways to Enjoy Geladinho premium ice cream candy infographic", caption: "4 Ways to Enjoy Geladinho" }
+   images: [
+      { file: "corp-xyz-geladinho.jpg", alt: "4 Ways to Enjoy Geladinho premium ice cream candy infographic", caption: "4 Ways to Enjoy Geladinho" },
       { file: "corp-xyz-gelandinho-prototype.jpg", alt: "CORP XYZ Gelandinho inedible prototype", caption: "Gelandinho prototype — inedible, not a finished edible product" }
     ],
     docs: [
