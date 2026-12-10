@@ -12,7 +12,7 @@ const SITE = {
   school: "MSU-IIT",
   schoolLong: "Mindanao State University–Iligan Institute of Technology",
   intro:
-    "A multi-batch showcase of student ventures, market research, prototypes, and live enterprises built by Young Entrepreneurs at Mindanao State University–Iligan Institute of Technology — designed to grow across three cohorts and pass down to future generations.",
+    "A multi-batch showcase of student ventures, market research, prototypes, and live enterprises built by Young Entrepreneurs at Mindanao State University–Iligan Institute of Technology that's designed to grow across three cohorts and pass down to future generations.",
   continuityNote:
     "Sustained across at least 3 Entrepreneurship batches (3-year horizon), with open codebase and hosting ready for handover to future student generations.",
   advisor: "Professor Jupert Jasser Abellana",
@@ -69,7 +69,7 @@ const BATCH_ROADMAP = [
     batch: "Batch 02 — Incoming Young Entrepreneurs",
     status: "Placeholder • Next Cohort",
     description:
-      "Reserved slot for the next batch of MSU-IIT Young Entrepreneurs to add their venture profiles, feasibility studies, product prototypes, and campus selling milestones."
+      "Reserved space for the next batch of MSU-IIT Young Entrepreneurs to add their venture profiles, feasibility studies, product prototypes, and campus selling milestones."
   },
   {
     year: "Year 3 • 2027–2028",
@@ -88,7 +88,7 @@ const SIDE_HUSTLES = [
     founder: "Ashley Galorio",
     role: "Founder & Independent Venture",
     description:
-      "Fresh, warm, and bite-sized mini donuts made daily in Iligan City — crafted with assorted toppings including Oreo crumble, chocolate sprinkles, matcha marshmallow, and candy-coated glazes.",
+      "Fresh, warm, and bite-sized mini donuts made daily in Iligan City crafted with assorted toppings including Oreo crumble, chocolate sprinkles, matcha marshmallow, and candy-coated glazes.",
     logo: "floumi-donuts-logo.jpg",
     logoAlt: "Floumi Donuts pink kawaii donut logo",
     sampleImage: "floumi-donuts-sample.jpg",
@@ -102,7 +102,7 @@ const SIDE_HUSTLES = [
     founder: "Alex Demettre",
     role: "Product Supplier · Kolambugan",
     description:
-      "Crispy, locally produced lutya (taro) chips in kraft stand-up pouches from Kolambugan — supplied for student events, resellers, and campus snack distribution.",
+      "Crispy, locally produced lutya (taro) chips in kraft stand-up pouches from Kolambugan supplied for student events, resellers, and campus snack distribution.",
     logo: "pauls-lutya-chips.jpg",
     logoAlt: "Three kraft pouches of Paul's Lutya Chips",
     sampleImage: "",
