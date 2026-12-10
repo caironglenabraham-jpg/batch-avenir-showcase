@@ -142,12 +142,29 @@
     });
   }
 
-  function renderSideHustles() {
+ function renderSideHustles() {
     var wrap = document.getElementById("home-side-hustles");
     if (!wrap || typeof SIDE_HUSTLES === "undefined") return;
 
     SIDE_HUSTLES.forEach(function (s) {
       var card = el("article", "card");
+
+      if (s.logo) {
+        var media = el("div", "card-media");
+        var im = new Image();
+        im.src = IMG_DIR + s.logo;
+        im.alt = s.logoAlt || (s.name + " logo");
+        im.loading = "lazy";
+        im.decoding = "async";
+        im.addEventListener("error", function () {
+          media.classList.add("is-missing");
+          im.remove();
+          media.appendChild(el("span", "card-media-fallback", s.name));
+        });
+        media.appendChild(im);
+        card.appendChild(media);
+      }
+
       var body = el("div", "card-body");
       body.appendChild(el("h3", "card-title", s.name));
       body.appendChild(el("span", "badge stage-selling", s.role));
@@ -158,6 +175,22 @@
       body.appendChild(founderP);
 
       body.appendChild(el("p", "card-members", s.description));
+
+      if (s.sampleImage) {
+        var sampleWrap = el("figure", "shot");
+        sampleWrap.style.marginTop = "0.75rem";
+        var sampleIm = new Image();
+        sampleIm.src = IMG_DIR + s.sampleImage;
+        sampleIm.alt = s.sampleAlt || (s.name + " sample product");
+        sampleIm.loading = "lazy";
+        sampleIm.decoding = "async";
+        sampleIm.addEventListener("load", function () {
+          sampleWrap.classList.add("is-loaded");
+        });
+        sampleWrap.appendChild(sampleIm);
+        sampleWrap.appendChild(el("figcaption", null, "Sample product"));
+        body.appendChild(sampleWrap);
+      }
 
       if (s.link) {
         var btn = el("a", "btn btn-primary", s.linkLabel || "Visit Venture ↗");
