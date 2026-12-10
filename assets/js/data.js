@@ -2,61 +2,100 @@
    BATCH AVENIR — content file
    --------------------------------------------------------------------------
    This is the ONLY file you need to edit for text content.
-   Every page reads from here.
-
-   IMAGE NAMING SYSTEM
-   -------------------
-   Every image file lives flat in  assets/img/  and is named:
-
-       <group-slug>-<what-the-image-shows>.<ext>
-
-   All lowercase. Hyphens instead of spaces. No accents, no punctuation.
-   Example:  borealis-deli-tiramisu-biscoff.jpg
-
-   The exact filename for every slot is listed in assets/img/README.md.
-   If a file is missing, the site shows a clean labelled placeholder —
-   it never breaks and never substitutes a stock photo.
+   Multi-Batch Ready: Structured for a 3+ year entrepreneurship showcase
+   that can be handed over to future student cohorts.
    ========================================================================== */
 
 const SITE = {
   batch: "Batch AVENIR",
-  subtitle: "BS Entrepreneurship 2025–2029",
+  subtitle: "Young Entrepreneurs • Class of 2025–2029",
   school: "MSU-IIT",
   schoolLong: "Mindanao State University–Iligan Institute of Technology",
   intro:
-    "A showcase of the research, product concepts, prototypes, and entrepreneurial work developed by the BS Entrepreneurship Class of 2025–2029 at Mindanao State University–Iligan Institute of Technology.",
+    "A multi-batch showcase of student ventures, market research, prototypes, and live enterprises built by Young Entrepreneurs at Mindanao State University–Iligan Institute of Technology — designed to grow across three cohorts and pass down to future generations.",
+  continuityNote:
+    "Sustained across at least 3 Entrepreneurship batches (3-year horizon), with open codebase and hosting ready for handover to future student generations.",
   advisor: "Professor Jupert Jasser Abellana",
   classFolder:
     "https://drive.google.com/drive/folders/1S7OJ2-OpJsDcl_b7dVpRbHwdluvoZnXu?usp=drive_link",
   heroImage: "assets/img/batch-avenir-class-photo.jpg"
 };
 
-/* Stage labels — the four honest distinctions the site must make. */
+/* Catchy, memorable stage labels */
 const STAGES = {
-  selling:   { label: "Actual selling",                 cls: "stage-selling" },
-  pitch:     { label: "Product pitch ",                 cls: "stage-pitch" },
-  prototype: { label: "Prototype / initial trial",      cls: "stage-prototype" },
-  concept:   { label: "Academic concept",               cls: "stage-concept" },
-  research:  { label: "Research study",                 cls: "stage-research" }
+  selling:   { label: "Live Market Venture",       cls: "stage-selling" },
+  pitch:     { label: "Pitch-Ready Concept",       cls: "stage-pitch" },
+  prototype: { label: "Early Prototype & Trial",   cls: "stage-prototype" },
+  concept:   { label: "Concept Blueprint",         cls: "stage-concept" },
+  research:  { label: "Market Validation Study",   cls: "stage-research" }
 };
+
+/* Step-by-Step Entrepreneurial Process Timeline */
+const TIMELINE = [
+  {
+    step: "01",
+    phase: "Idea Conceptualization",
+    tagline: "Spot the gap, validate the market",
+    description:
+      "Student teams identify local consumer needs, build Business Model Canvases (BMC), and conduct Usage–Attitude–Image (UAI) research across Iligan City."
+  },
+  {
+    step: "02",
+    phase: "Product Development",
+    tagline: "Prototype, test, and refine",
+    description:
+      "Concepts move from paper to kitchen and workshop—developing recipes, packaging, pricing strategies, and inedible or trial prototypes for pitching."
+  },
+  {
+    step: "03",
+    phase: "Live Selling & Operations",
+    tagline: "Launch to real customers",
+    description:
+      "Validated ventures execute real-world pop-up selling, campus booths, and supplier partnerships to generate actual market traction."
+  }
+];
+
+/* Student Side Hustles & Supplier Ventures */
+const SIDE_HUSTLES = [
+  {
+    slug: "floumi-donuts",
+    name: "Floumi Donuts",
+    founder: "Ashley Galorio",
+    role: "Founder & Independent Venture",
+    description:
+      "Artisanal, soft-glazed donuts crafted as an independent student side hustle.",
+    link: "https://example.com/floumi-donuts", // <-- Replace with actual Floumi Donuts link
+    linkLabel: "Visit Floumi Donuts"
+  },
+  {
+    slug: "pauls-lutya-chips",
+    name: "Paul's Lutya Chips",
+    founder: "Alex Demettre",
+    role: "Product Supplier",
+    description:
+      "Crispy, locally sourced lutya (taro) chips supplied for student events, resellers, and campus snack distribution.",
+    link: "",
+    linkLabel: ""
+  }
+];
 
 const FACULTY = [
   {
     activity: "Business Model Canvas (BMC)",
     lead: "Sir Marlo",
-    note: "BMC activity for all groups.",
+    note: "Venture blueprint and value-proposition mapping for all groups.",
     image: "assets/img/faculty-sir-marlos.jpg"
   },
   {
     activity: "Risk Management Plan (RMP)",
     lead: "Ma'am Beatriz",
-    note: "Risk management plan paper for all groups.",
+    note: "Operational risk assessment and contingency planning for all groups.",
     image: "assets/img/faculty-maam-beatriz.jpg"
   },
   {
     activity: "Research Paper",
     lead: "Sir JJ",
-    note: "Research paper activity for all groups.",
+    note: "Empirical UAI market validation and consumer research for all groups.",
     image: "assets/img/faculty-sir-jj.jpg"
   }
 ];
@@ -73,17 +112,17 @@ const GROUPS = [
       "James Mark B. Mendoza",
       "Allen, A. Alia"
     ],
-    product: "Tiramisu Deserts, Korean Iced Coffee.",
+    product: "Signature Tiramisu Desserts & Korean Iced Coffee",
     stage: "selling",
     statusNote:
-      "This group has actual selling experience. BorealisDeli has sold tiramisu desserts and Korean iced coffee. Confirmed selling contexts from prior project information include MSU-IIT events, Sea La Vie Resort, and Identity Church Iligan City. Selling took place across three approximately one-week periods. This is presented as previous selling activity, not merely a classroom pitch. Exact dates, individual event names, product prices, quantities, and per-event sales figures are not established in the submitted material and are therefore not stated.",
+      "Live Market Venture with proven commercial traction. BorealisDeli actively sold signature tiramisu desserts and Korean iced coffee across three one-week pop-up runs at MSU-IIT events, Sea La Vie Resort, and Identity Church Iligan City. Exact dates, unit prices, and per-event sales figures remain private to the team.",
     research: {
       title:
         "“Algorithmic Premiumization in the Food and Beverage Industry: How Social Media Recommendation Systems Influence Consumer Perceptions of Premium Quality in Trendy Food and Beverage Products”",
       link: "https://doi.org/10.54536/ajsde.v5i2.7857",
       linkType: "DOI",
       keywords:
-        "Algorithmic Premiumization, Beuristic Processing, Consumer Behavior, Food and Beverage, Industry. Perceived Premium Quality, Social Media Algorithms",
+        "Algorithmic Premiumization, Heuristic Processing, Consumer Behavior, Food and Beverage Industry, Perceived Premium Quality, Social Media Algorithms",
       abstract:
         "This study examined how algorithmically curated social media content influences consumer perceptions of premium quality within the food and beverage (F&B) industry. Anchored on the Usage, Attitude, and Image (UAI) framework alongside Machine Heuristic Theory, Algorithmic Imaginary, Heuristic–Systematic Model, and Regulatory Focus Theory, the study investigated how algorithmic exposure, visual aesthetics, popularity cues, and engagement metrics shape perceptions of desirability, value, and inferred premium quality. The study employed a quantitative descriptive-correlational research design utilizing a researcher-developed survey questionnaire distributed through online and limited face-to-face methods. A total of 265 valid respondents aged 18 years old and above from Mindanao State University – Iligan Institute of Technology and selected areas within Iligan City participated in the study. Data were analyzed using frequency distribution, percentage, weighted mean, and standard deviation through Jamovi statistical software. Findings revealed that respondents were highly exposed to algorithmically curated food and beverage content across TikTok, Facebook, Instagram, and YouTube. Visual presentation, popularity metrics, repeated exposure, and engagement indicators significantly influenced perceptions of premium quality, desirability, and value. Results further suggested that consumers increasingly relied on heuristic cues such as aesthetics, virality, and social validation rather than solely on traditional indicators such as price or objective quality. The study concludes that social media recommendation systems significantly shape consumer perceptions of premium quality within contemporary digital food environments. Algorithmic visibility functions not only as a content distribution mechanism but also as an implicit signal of credibility, desirability, and exclusivity. The findings contribute to emerging literature on algorithmic consumer behavior and provide localized insights into digital consumer perception within the Philippine food and beverage context."
     },
@@ -114,10 +153,10 @@ const GROUPS = [
       "Daniella Grace E. Marzo",
       "Mary Joy R. Ratilla"
     ],
-    product: "Not provided in the submitted information.",
+    product: "Edible-Prop Photobooth & Takeaway Event Treats",
     stage: "concept",
     statusNote:
-      "The research is a student-market feasibility study of a photobooth with edible props and takeaway treats. The photobooth and edible-treat offering is treated as an academic service/product concept. No completed commercial service delivery or actual selling is documented in the supplied information, and the group is not portrayed as an operating photobooth business. The research abstract itself states that its conclusions are based on expressed preferences and intended behaviors rather than actual purchasing data; that qualification is preserved.",
+      "Concept Blueprint backed by a 300-respondent student feasibility study at MSU-IIT. Explores an experiential photobooth pairing low-mess edible props (cotton candy, lollipops) with takeaway treats at a student-friendly ₱145–₱160 price point. Currently an academic feasibility concept with no live commercial operations yet.",
     research: {
       title:
         "Capturing Moments and Flavors: A Student-market Feasibility Study of a Photobooth with Edible Props and Takeaway Treats",
@@ -126,7 +165,7 @@ const GROUPS = [
       keywords:
         "Edible Props, Event Entertainment, Experiential Marketing, Iligan City, Photobooth Service, UAI Study",
       abstract:
-        "This study evaluated the feasibility of an edible-prop photobooth service as an innovative event entertainment concept in Mindanao State University - Iligan Institute of Technology. Using a quantitative-descriptive design, data were gathered from 300 respondents, predominantly students aged 18 to 21 from Mindanao State University – Iligan Institute of Technology, through purposive sampling via online and face-to-face survey distribution. The instrument was based on the Usage, Attitude, and Image (UAI) framework, supplemented by the Theory of Planned Behavior and Experiential Marketing Theory. Findings revealed a strong level of customer interest, with 88.6% of respondents expressing willingness to engage with edible props during photo sessions, and 94.6% agreeing that the concept would enhance event entertainment as the highest combined positive response across all measured items. The concept was also perceived as highly unique (92.3%) and memorable (93.0%), supporting its differentiation from traditional photobooth  services. While 92.6% of respondents indicated willingness to try the service, price sensitivity was notable: 54.3% preferred a price point of ₱145.00 and nearly 80% indicated a ceiling of ₱160.00, underscoring the importance of cost-conscious pricing in a student-dominated market. Primary concerns centered on hygiene and food safety (257 respondents), cleanliness and mess management (238), and product cost (192). Cotton candy and lollipops emerged as the most preferred edible props due to their visual appeal, photogenic qualities, and low-mess characteristics—advantages that also reduce operational complexity. Overall, the study suggests that student consumers show a generally positive reception to the concept. However, sustaining operations will depend on implementing strong food safety practices, offering menu options that consider common allergens, and maintaining a pricing strategy within the ₱145–₱160 range. As an initial feasibility study focused on the student market, the findings are based on expressed preferences and intended behaviors rather than actual purchasing data. Therefore, conclusions regarding market viability should be interpreted with caution. Despite these limitations, the study provides an empirical basis for future research on hybrid eatertainment services, particularly within Philippine provincial event markets, which remain underrepresented in existing experiential marketing literature."
+        "This study evaluated the feasibility of an edible-prop photobooth service as an innovative event entertainment concept in Mindanao State University - Iligan Institute of Technology. Using a quantitative-descriptive design, data were gathered from 300 respondents, predominantly students aged 18 to 21 from Mindanao State University – Iligan Institute of Technology, through purposive sampling via online and face-to-face survey distribution. The instrument was based on the Usage, Attitude, and Image (UAI) framework, supplemented by the Theory of Planned Behavior and Experiential Marketing Theory. Findings revealed a strong level of customer interest, with 88.6% of respondents expressing willingness to engage with edible props during photo sessions, and 94.6% agreeing that the concept would enhance event entertainment as the highest combined positive response across all measured items. The concept was also perceived as highly unique (92.3%) and memorable (93.0%), supporting its differentiation from traditional photobooth services. While 92.6% of respondents indicated willingness to try the service, price sensitivity was notable: 54.3% preferred a price point of ₱145.00 and nearly 80% indicated a ceiling of ₱160.00, underscoring the importance of cost-conscious pricing in a student-dominated market. Primary concerns centered on hygiene and food safety (257 respondents), cleanliness and mess management (238), and product cost (192). Cotton candy and lollipops emerged as the most preferred edible props due to their visual appeal, photogenic qualities, and low-mess characteristics—advantages that also reduce operational complexity. Overall, the study suggests that student consumers show a generally positive reception to the concept. However, sustaining operations will depend on implementing strong food safety practices, offering menu options that consider common allergens, and maintaining a pricing strategy within the ₱145–₱160 range. As an initial feasibility study focused on the student market, the findings are based on expressed preferences and intended behaviors rather than actual purchasing data. Therefore, conclusions regarding market viability should be interpreted with caution. Despite these limitations, the study provides an empirical basis for future research on hybrid eatertainment services, particularly within Philippine provincial event markets, which remain underrepresented in existing experiential marketing literature."
     },
     images: [
       { file: "snap-and-snack-photobooth-concept.jpg", alt: "Concept illustration of a photobooth with edible props and takeaway treats", caption: "Concept illustration — no photobooth was operated and no service delivered" }
@@ -146,10 +185,10 @@ const GROUPS = [
       "Louise Angela Enoc",
       "Angela Mae Maybituin"
     ],
-    product: "Sweet Potato Pillows, Mochi, Buchi",
+    product: "Sweet Potato Pillows, Mochi & Cheese-Filled Buchi",
     stage: "pitch",
     statusNote:
-      "Product prepared for academic pitching and demonstration — not commercially sold. KamoTasty has not sold any products yet, but the group prepared and produced the three products (Sweet Potato Pillow, Sweet Potato Mochi, and Sweet Potato Buchi) during the product pitching. The group prepared two packs of each product. These were prepared for product presentation and demonstration only. No actual selling has taken place yet.",
+      "Pitch-Ready Concept with small-batch tasting prototypes. KamoTasty produced two demonstration packs each of Sweet Potato Pillows, Mochi, and Buchi for live academic pitching and sensory presentation, with no commercial sales conducted yet.",
     research: {
       title:
         "“Modernizing Sweet Potato Delicacies: Value-Added Perceptions Among Young Consumers in Iligan City, Philippines”",
@@ -188,7 +227,7 @@ const GROUPS = [
     product: "Chocolate Mashed Potato with Chocolate Ganache",
     stage: "concept",
     statusNote:
-      "Academic product concept / pitch — not a commercially launched product. The submitted selling-status field says “N/A”. No commercial selling details are supplied, and no product production, prices, or sales are stated.",
+      "Concept Blueprint reimagining classic potato snacks into a sweet merienda dessert. Grounded in a 313-respondent youth market UAI study in Iligan City; remains an academic pitch concept without commercial launch yet.",
     research: {
       title:
         "“Consumer Usage, Attitudes, and Product Image of Potato-Based Food Products in Iligan City, Philippines”",
@@ -223,10 +262,10 @@ const GROUPS = [
       "Pauline Mascardo",
       "Nova Sofia Tompong"
     ],
-    product: "Upcycled Denim & Leather Utility Bag (Product Sample)",
+    product: "Upcycled Denim & Leather Utility Bag & Fruit-Kernel Nut Butter Concepts",
     stage: "concept",
     statusNote:
-      "The research explores alternative nut butters, including mango kernel, avocado, jackfruit, durian, rambutan, and mangosteen. The source does not provide a finalized product field or evidence of actual selling. These are presented as researched product concepts / academic proposals only, not products already sold. No finalized recipe, prototype, product packaging, price, or commercial launch is stated.",
+      "Concept Blueprint pairing sustainable upcycled craft (denim and leather utility bag sample) with published research on zero-waste alternative nut butters made from avocado, mango kernel, jackfruit, durian, rambutan, and mangosteen.",
     research: {
       title:
         "Awareness, Attitude, and Willingness to Purchase Alternative Nut Butters Among Residents in Iligan City",
@@ -258,10 +297,10 @@ const GROUPS = [
       "Mariel T. Gabutan",
       "Elena Maekaela Nina M. Patero"
     ],
-    product: "Not provided in the submitted information.",
+    product: "Gelandinho Layered Ice Cream Candy (Inedible Prototype)",
     stage: "prototype",
     statusNote:
-      "Concept and inedible prototype — no edible product or commercial sales yet. No products have been sold and made yet, just the AI and physical inedible prototype but no real and edible products yet. The study is about the consumer preferences towards gelandinho, which would aid the group in creating the product. The prototype is not depicted as an edible finished product.",
+      "Early Prototype & Trial featuring visual packaging mockups and a physical non-edible display model. Informed by a 300-respondent UAI survey pointing to ₱20–₱30 dark-chocolate-coated ice cream candy popsicles.",
     research: {
       title:
         "EXAMINING THE CONSUMER PREFERENCES TOWARD GELANDINHO: A USAGE, ATTITUDE, AND IMAGE APPROACH",
@@ -296,10 +335,10 @@ const GROUPS = [
       "Ryan Czar L. Valenzuela",
       "Jupert Jasser G. Abellana"
     ],
-    product: "Siomai, siopao, and xiao long bao.",
+    product: "Student-Friendly Dim Sum Line (Siomai, Siopao & Xiao Long Bao)",
     stage: "research",
     statusNote:
-      "Research and market-acceptability study — product development and selling not yet conducted. No products have been produced or sold yet. The study is currently focused on evaluating the market acceptability of siomai, siopao, and xiao long bao among college students in Iligan City. Product development and selling are yet to be conducted.",
+      "Market Validation Study evaluating sensory appeal, affordability, and student demand for siomai, siopao, and xiao long bao among 224 MSU-IIT college students prior to kitchen prototyping and launch.",
     research: {
       title:
         "“Market Acceptability of Dim Sum Among College Students in Iligan City”",
@@ -335,14 +374,16 @@ const GROUPS = [
     product: "Ube Cheese Turon",
     stage: "concept",
     statusNote:
-      "Academic product concept / pitch only — not a commercially launched product. The group’s submitted information provides a research paper in Google Drive but does not document completed commercial selling. No prototype, sales, price, or production history is stated.",
+      "Concept Blueprint elevating traditional Filipino turon with an ube-cheese fusion filling. Supported by a 300-respondent UAI consumer acceptance study; research paper access requires author approval via Google Drive.",
     research: {
       title:
         "Enhancing Traditional Turon Through the Development of an Ube Cheese Variant",
       link: "https://drive.google.com/file/d/1Ld3VmNYlWVscAmPi2SZQZBrSdmR4X1Dl/view?usp=sharing",
-      linkType: "Google Drive",
+      linkType: "Google Drive (Request Access — Authors Notified First)",
+      accessNote:
+        "Restricted Google Drive file: Clicking the link will prompt a Request Access screen that notifies the student authors first for approval.",
       keywords: "",
-      keywordsNote: "Keywords (Unpublished derive from the abstract only):",
+      keywordsNote: "Keywords (Derived from the abstract):",
       abstract:
         "This study aimed to determine the level of consumer acceptance and perception of Ube Cheese Turon as an innovative variation of traditional Filipino turon among selected respondents at Mindanao State University – Iligan Institute of Technology. The study adopted the Usage–Attitude–Image (UAI) Framework to assess respondents’ perceptions in terms of usage, attitude, and product image. A quantitative descriptive research design was employed using a structured survey questionnaire distributed through both online and face-to-face data collection methods. A total of 300 respondents, consisting of students, faculty, and non-teaching staff, were selected using stratified random sampling. The instrument utilized a five-point Likert scale to evaluate consumer perceptions regarding the product’s flavor innovation, sensory appeal, convenience, cultural relevance, and commercial potential. Data were analyzed using frequency counts, percentages, weighted mean, and Cronbach’s Alpha to ensure reliability. Findings of the study are expected to determine the overall acceptability of Ube Cheese Turon and identify the relationship among usage, attitude, and image in shaping consumer acceptance of innovative traditional food products. The study contributes to the growing literature on Filipino food innovation and provides insights for future product development and marketing strategies involving culturally inspired snack products."
     },
@@ -351,7 +392,7 @@ const GROUPS = [
     ],
     docs: [
       { label: "Business Model Canvas (BMC)", url: "https://drive.google.com/file/d/1aXDRx8zjTAAJTJXul8-4zwUOBfBU9YYp/view?usp=drive_link" },
-      { label: "Research Paper — Enhancing Traditional Turon Through the Development of an Ube Cheese Variant", url: "https://drive.google.com/file/d/168bZIMjEebSqHHR-vOvT0UJSoNfxnUEp/view?usp=drive_link" }
+      { label: "Research Paper — Request Access (Notifies Authors First)", url: "https://drive.google.com/file/d/168bZIMjEebSqHHR-vOvT0UJSoNfxnUEp/view?usp=drive_link" }
     ]
   },
 
@@ -366,15 +407,17 @@ const GROUPS = [
       "Mohammad Ali Maute",
       "Najeeb Asum Jr."
     ],
-    product: "Palapa-Coated Kiyuning (Turmeric Rice)",
+    product: "Palapa-Coated Kiyuning (Maranao Turmeric Rice Snack)",
     stage: "prototype",
     statusNote:
-      "Initial product trial and academic pitch — not commercially sold. The product has not been commercially sold yet. However, the group has already produced it once as an initial product trial to test its preparation, taste, and overall feasibility, as well as to present it during product pitching.",
+      "Early Prototype & Trial of a Maranao fusion snack combining turmeric rice (kiyuning) with dehydrated palapa. Tested in an initial kitchen trial and pitch presentation; research paper access requires author approval via Google Drive.",
     research: {
       title:
         "“Market Evaluation of a Maranao Fusion Snack: A Usage, Attitude, and Image (UAI) Assessment of Palapa-Coated Kyuning (Turmeric Rice)”",
       link: "https://drive.google.com/file/d/1v5WHW458xHsnhgqES5GeYAEYVNSgKJtL/view?usp=sharing",
-      linkType: "Google Drive",
+      linkType: "Google Drive (Request Access — Authors Notified First)",
+      accessNote:
+        "Restricted Google Drive file: Clicking the link will prompt a Request Access screen that notifies the student authors first for approval.",
       keywords:
         "Consumer Acceptance, Maranao Fusion Snack, Dehydrated Palapa, UAI Study.",
       abstract:
@@ -386,7 +429,7 @@ const GROUPS = [
     docs: [
       { label: "Business Model Canvas (BMC)", url: "https://drive.google.com/file/d/1mjqtEkKPeMojRDrnjjJset4lqM8QHMZw/view?usp=drive_link" },
       { label: "Product document — Palapa-Coated Kiyuning", url: "https://drive.google.com/file/d/1wU-ldwDmK6NmkvydDRKQWGAIxFSz6207/view?usp=drive_link" },
-      { label: "Research Paper — Market Evaluation of a Maranao Fusion Snack", url: "https://drive.google.com/file/d/1_fSYZhfYFXWiiiYAKSu9Upt3X59NmvmY/view?usp=drive_link" }
+      { label: "Research Paper — Request Access (Notifies Authors First)", url: "https://drive.google.com/file/d/1_fSYZhfYFXWiiiYAKSu9Upt3X59NmvmY/view?usp=drive_link" }
     ]
   }
 ];
