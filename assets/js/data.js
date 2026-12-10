@@ -75,15 +75,15 @@ const SIDE_HUSTLES = [
     slug: "pauls-lutya-chips",
     name: "Paul's Lutya Chips",
     founder: "Alex Demettre",
-    role: "Product Supplier",
+    role: "Product Supplier · Kolambugan",
     description:
-      "Crispy, locally sourced lutya (taro) chips supplied for student events, resellers, and campus snack distribution.",
-    logo: "",
-    logoAlt: "",
+      "Crispy, locally produced lutya (taro) chips in kraft stand-up pouches from Kolambugan — supplied for student events, resellers, and campus snack distribution.",
+    logo: "pauls-lutya-chips.jpg",
+    logoAlt: "Three kraft pouches of Paul's Lutya Chips",
     sampleImage: "",
     sampleAlt: "",
-    link: "",
-    linkLabel: ""
+    link: "https://www.facebook.com/profile.php?id=61573811332509",
+    linkLabel: "Visit Paul's Lutya Chips on Facebook"
   }
 ];
 
