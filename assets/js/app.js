@@ -17,14 +17,6 @@
     return n;
   }
 
-  function esc(s) {
-    return String(s === undefined || s === null ? "" : s)
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
-  }
-
   function groupBySlug(slug) {
     for (var i = 0; i < GROUPS.length; i++) {
       if (GROUPS[i].slug === slug) return GROUPS[i];
@@ -36,6 +28,10 @@
     var s = STAGES[stage] || STAGES.concept;
     var span = el("span", "badge " + s.cls, s.label);
     return span;
+  }
+
+  function isDriveLink(linkType) {
+    return String(linkType || "").toLowerCase().indexOf("google drive") !== -1;
   }
 
   /* Image tile with a graceful, labelled placeholder if the file is absent. */
@@ -119,13 +115,62 @@
     body.appendChild(prod);
 
     var mem = el("p", "card-members");
-    mem.appendChild(el("span", "card-label", "Members"));
+    mem.appendChild(el("span", "card-label", "Founders"));
     mem.appendChild(document.createTextNode(g.members.join(", ")));
     body.appendChild(mem);
 
-    body.appendChild(el("span", "card-cta", "View profile →"));
+    body.appendChild(el("span", "card-cta", "View venture profile →"));
     a.appendChild(body);
     return a;
+  }
+
+  /* ---------- timeline & side hustles ------------------------------------ */
+
+  function renderTimeline() {
+    var wrap = document.getElementById("home-timeline");
+    if (!wrap || typeof TIMELINE === "undefined") return;
+
+    TIMELINE.forEach(function (t) {
+      var card = el("article", "card");
+      var body = el("div", "card-body");
+      body.appendChild(el("span", "badge badge-link", "Step " + t.step));
+      body.appendChild(el("h3", "card-title", t.phase));
+      body.appendChild(el("p", "card-sub", t.tagline));
+      body.appendChild(el("p", "card-members", t.description));
+      card.appendChild(body);
+      wrap.appendChild(card);
+    });
+  }
+
+  function renderSideHustles() {
+    var wrap = document.getElementById("home-side-hustles");
+    if (!wrap || typeof SIDE_HUSTLES === "undefined") return;
+
+    SIDE_HUSTLES.forEach(function (s) {
+      var card = el("article", "card");
+      var body = el("div", "card-body");
+      body.appendChild(el("h3", "card-title", s.name));
+      body.appendChild(el("span", "badge stage-selling", s.role));
+
+      var founderP = el("p", "card-product");
+      founderP.appendChild(el("span", "card-label", "Led by"));
+      founderP.appendChild(document.createTextNode(s.founder));
+      body.appendChild(founderP);
+
+      body.appendChild(el("p", "card-members", s.description));
+
+      if (s.link) {
+        var btn = el("a", "btn btn-primary", s.linkLabel || "Visit Venture ↗");
+        btn.href = s.link;
+        btn.target = "_blank";
+        btn.rel = "noopener noreferrer";
+        btn.style.marginTop = "0.75rem";
+        body.appendChild(btn);
+      }
+
+      card.appendChild(body);
+      wrap.appendChild(card);
+    });
   }
 
   /* ---------- page: home ------------------------------------------------- */
@@ -140,21 +185,26 @@
     if (hero) {
       hero.appendChild(shot({
         file: "batch-avenir-class-photo.jpg",
-        alt: "Batch AVENIR class photograph",
+        alt: "Batch AVENIR Young Entrepreneurs class photograph",
         caption: ""
       }));
+    }
+
+    var continuity = document.getElementById("continuity-note");
+    if (continuity && SITE.continuityNote) {
+      continuity.textContent = SITE.continuityNote;
     }
 
     var stats = document.getElementById("home-stats");
     if (stats) {
       var doi = GROUPS.filter(function (g) { return g.research.linkType === "DOI"; }).length;
-      var drive = GROUPS.filter(function (g) { return g.research.linkType === "Google Drive"; }).length;
+      var drive = GROUPS.filter(function (g) { return isDriveLink(g.research.linkType); }).length;
       var selling = GROUPS.filter(function (g) { return g.stage === "selling"; }).length;
       var data = [
-        [String(GROUPS.length), "Business profiles"],
-        [String(doi), "DOI-linked papers"],
-        [String(drive), "Google Drive papers"],
-        [String(selling), "Group with actual selling"]
+        [String(GROUPS.length), "Student ventures"],
+        [String(doi), "DOI-published studies"],
+        [String(drive), "Author-gated Drive papers"],
+        ["3 Batches", "3-year handover roadmap"]
       ];
       data.forEach(function (d) {
         var box = el("div", "stat");
@@ -163,6 +213,9 @@
         stats.appendChild(box);
       });
     }
+
+    renderTimeline();
+    renderSideHustles();
   }
 
   /* ---------- page: groups directory ------------------------------------- */
@@ -184,7 +237,7 @@
 
     if (!g) {
       root.appendChild(el("h1", null, "Profile not found"));
-      var p = el("p", "muted", "Choose a business from the group directory.");
+      var p = el("p", "muted", "Choose a business from the venture directory.");
       root.appendChild(p);
       var back = el("a", "btn", "Back to Groups");
       back.href = "groups.html";
@@ -196,7 +249,7 @@
 
     /* header */
     var head = el("header", "profile-head");
-    var crumb = el("a", "crumb", "← Back to Groups");
+    var crumb = el("a", "crumb", "← Back to Venture Directory");
     crumb.href = "groups.html";
     head.appendChild(crumb);
 
@@ -206,7 +259,7 @@
     root.appendChild(head);
 
     /* identity + members */
-    var idSec = section("Group identity and members");
+    var idSec = section("Venture team & student founders");
     var memList = el("ul", "member-list");
     g.members.forEach(function (m) { memList.appendChild(el("li", null, m)); });
     idSec.appendChild(memList);
@@ -215,7 +268,7 @@
     /* product + status */
     var prodSec = section("Product or service concept");
     prodSec.appendChild(el("p", "lead", g.product));
-    prodSec.appendChild(el("h3", "mini-head", "Product / venture status"));
+    prodSec.appendChild(el("h3", "mini-head", "Venture milestone & status"));
     prodSec.appendChild(el("p", null, g.statusNote));
     root.appendChild(prodSec);
 
@@ -226,6 +279,12 @@
     meta.appendChild(el("span", "badge badge-link", g.research.linkType));
     resSec.appendChild(meta);
 
+    if (g.research.accessNote) {
+      var note = el("p", "muted", g.research.accessNote);
+      note.style.marginBottom = "0.75rem";
+      resSec.appendChild(note);
+    }
+
     if (g.research.keywords) {
       resSec.appendChild(el("h4", "mini-head", "Keywords"));
       resSec.appendChild(el("p", "keywords", g.research.keywords));
@@ -234,7 +293,10 @@
       resSec.appendChild(el("p", "keywords muted", g.research.keywordsNote));
     }
 
-    var readBtn = el("a", "btn btn-primary", "Read Research Paper");
+    var btnLabel = isDriveLink(g.research.linkType)
+      ? "Request Research Paper Access (Notifies Authors)"
+      : "Read Research Paper";
+    var readBtn = el("a", "btn btn-primary", btnLabel);
     readBtn.href = g.research.link;
     readBtn.target = "_blank";
     readBtn.rel = "noopener noreferrer";
@@ -296,6 +358,10 @@
       card.appendChild(el("h3", "paper-title", g.research.title));
       card.appendChild(el("p", "paper-group", g.name));
 
+      if (g.research.accessNote) {
+        card.appendChild(el("p", "muted", g.research.accessNote));
+      }
+
       if (g.research.keywords) {
         card.appendChild(el("p", "keywords", g.research.keywords));
       } else if (g.research.keywordsNote) {
@@ -303,7 +369,10 @@
       }
 
       var actions = el("div", "paper-actions");
-      var read = el("a", "btn btn-primary", "Read Research Paper");
+      var btnLabel = isDriveLink(g.research.linkType)
+        ? "Request Access (Notifies Authors)"
+        : "Read Research Paper";
+      var read = el("a", "btn btn-primary", btnLabel);
       read.href = g.research.link;
       read.target = "_blank";
       read.rel = "noopener noreferrer";
