@@ -64,7 +64,7 @@ const SIDE_HUSTLES = [
     role: "Founder & Independent Venture",
     description:
       "Artisanal, soft-glazed donuts crafted as an independent student side hustle.",
-    link: "https://example.com/floumi-donuts", // <-- Replace with actual Floumi Donuts link
+    link: "https://web.facebook.com/profile.php?id=61590876687881&rdid=QyMtE2IMt05eA5io&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1HsdfWXig6&_rdc=1&_rdr", // <-- Replace with actual Floumi Donuts link
     linkLabel: "Visit Floumi Donuts"
   },
   {
