@@ -142,7 +142,7 @@
     });
   }
 
- function renderSideHustles() {
+  function renderSideHustles() {
     var wrap = document.getElementById("home-side-hustles");
     if (!wrap || typeof SIDE_HUSTLES === "undefined") return;
 
@@ -224,8 +224,6 @@
 
   /* ---------- page: home ------------------------------------------------- */
 
-  /* ---------- page: home ------------------------------------------------- */
-
   function renderHome() {
     var grid = document.getElementById("home-groups");
     if (grid) {
@@ -267,6 +265,7 @@
 
     renderTimeline();
     renderSideHustles();
+    renderBatchRoadmap();
   }
 
   /* ---------- page: groups directory ------------------------------------- */
