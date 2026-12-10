@@ -433,6 +433,8 @@ const GROUPS = [
     },
     images: [
       { file: "kiyupals-palapa-coated-kiyuning.jpg", alt: "KiyuPals Palapa-Coated Kiyuning (Turmeric Rice)", caption: "Palapa-Coated Kiyuning (Turmeric Rice)" }
+      { file: "kiyupals-palapa-coated-kiyuning.jpg", alt: "KiyuPals Palapa-Coated Kiyuning (Turmeric Rice)", caption: "Palapa-Coated Kiyuning (Turmeric Rice)" },
+      { file: "kiyupals-packaging-concept.jpg", alt: "KiyuPals branded kraft boxes, paper bag, and stuffed kiyuning rolls", caption: "Branded packaging & product concept" }
     ],
     docs: [
       { label: "Business Model Canvas (BMC)", url: "https://drive.google.com/file/d/1mjqtEkKPeMojRDrnjjJset4lqM8QHMZw/view?usp=drive_link" },
