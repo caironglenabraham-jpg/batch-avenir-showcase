@@ -206,6 +206,24 @@
     });
   }
 
+  function renderBatchRoadmap() {
+    var wrap = document.getElementById("home-batch-roadmap");
+    if (!wrap || typeof BATCH_ROADMAP === "undefined") return;
+
+    BATCH_ROADMAP.forEach(function (b) {
+      var card = el("article", "card");
+      var body = el("div", "card-body");
+      body.appendChild(el("span", "badge badge-link", b.year));
+      body.appendChild(el("h3", "card-title", b.batch));
+      body.appendChild(el("p", "card-sub", b.status));
+      body.appendChild(el("p", "card-members", b.description));
+      card.appendChild(body);
+      wrap.appendChild(card);
+    });
+  }
+
+  /* ---------- page: home ------------------------------------------------- */
+
   /* ---------- page: home ------------------------------------------------- */
 
   function renderHome() {
