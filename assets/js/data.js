@@ -63,9 +63,13 @@ const SIDE_HUSTLES = [
     founder: "Ashley Galorio",
     role: "Founder & Independent Venture",
     description:
-      "Artisanal, soft-glazed donuts crafted as an independent student side hustle.",
-    link: "https://web.facebook.com/profile.php?id=61590876687881&rdid=QyMtE2IMt05eA5io&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1HsdfWXig6&_rdc=1&_rdr", // <-- Replace with actual Floumi Donuts link
-    linkLabel: "Visit Floumi Donuts"
+      "Fresh, warm, and bite-sized mini donuts made daily in Iligan City — crafted with assorted toppings including Oreo crumble, chocolate sprinkles, matcha marshmallow, and candy-coated glazes.",
+    logo: "floumi-donuts-logo.jpg",
+    logoAlt: "Floumi Donuts pink kawaii donut logo",
+    sampleImage: "floumi-donuts-sample.jpg",
+    sampleAlt: "Assorted bite-sized mini donuts by Floumi Donuts in cupcake liners",
+    link: "PASTE_FLOUMI_FACEBOOK_URL_HERE",
+    linkLabel: "Visit Floumi Donuts on Facebook"
   },
   {
     slug: "pauls-lutya-chips",
@@ -74,6 +78,10 @@ const SIDE_HUSTLES = [
     role: "Product Supplier",
     description:
       "Crispy, locally sourced lutya (taro) chips supplied for student events, resellers, and campus snack distribution.",
+    logo: "",
+    logoAlt: "",
+    sampleImage: "",
+    sampleAlt: "",
     link: "",
     linkLabel: ""
   }
