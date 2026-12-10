@@ -431,8 +431,7 @@ const GROUPS = [
       abstract:
         "This study evaluates the market viability of a Maranao-inspired fusion snack using Ned Roberto’s Usage, Attitude, and Image (UAI) framework. Addressing the gap in indigenous food innovation, a descriptive-correlational design was used, collecting survey data from 200 consumers in Iligan City. Results show a market largely composed of young (18–24), female, and budget-conscious individuals. The product demonstrated strong acceptance, with high ratings for portability, rice quality, flavor, convenience, and cultural appeal. It successfully appealed to both Maranao and non-Maranao consumers, indicating strong crossover potential. Overall, the findings suggest that traditional foods can be effectively adapted into modern, convenient formats for wider market acceptance, providing opportunities for local MSMEs."
     },
-    images: [
-      { file: "kiyupals-palapa-coated-kiyuning.jpg", alt: "KiyuPals Palapa-Coated Kiyuning (Turmeric Rice)", caption: "Palapa-Coated Kiyuning (Turmeric Rice)" }
+   images: [
       { file: "kiyupals-palapa-coated-kiyuning.jpg", alt: "KiyuPals Palapa-Coated Kiyuning (Turmeric Rice)", caption: "Palapa-Coated Kiyuning (Turmeric Rice)" },
       { file: "kiyupals-packaging-concept.jpg", alt: "KiyuPals branded kraft boxes, paper bag, and stuffed kiyuning rolls", caption: "Branded packaging & product concept" }
     ],
