@@ -55,6 +55,31 @@ const TIMELINE = [
   }
 ];
 
+/* 3-Year Multi-Batch Placeholder Timeline for Future Generations */
+const BATCH_ROADMAP = [
+  {
+    year: "Year 1 • 2025–2026",
+    batch: "Batch AVENIR (Inaugural Cohort)",
+    status: "Active Showcase",
+    description:
+      "9 student ventures, UAI consumer research studies, initial prototypes, live pop-up selling (BorealisDeli), and student side hustles establishing the foundational digital archive."
+  },
+  {
+    year: "Year 2 • 2026–2027",
+    batch: "Batch 02 — Incoming Young Entrepreneurs",
+    status: "Placeholder • Next Cohort",
+    description:
+      "Reserved slot for the next batch of MSU-IIT Young Entrepreneurs to add their venture profiles, feasibility studies, product prototypes, and campus selling milestones."
+  },
+  {
+    year: "Year 3 • 2027–2028",
+    batch: "Batch 03 — Legacy & Open Handover",
+    status: "Placeholder • Future Cohort",
+    description:
+      "Third-year expansion and full repository/hosting handover to the next generation of student builders, sustaining a living multi-year entrepreneurship archive."
+  }
+];
+
 /* Student Side Hustles & Supplier Ventures */
 const SIDE_HUSTLES = [
   {
